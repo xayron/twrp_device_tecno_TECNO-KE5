@@ -61,8 +61,8 @@ jobs:
 
       - name: Place TECNO-KE5 device tree
         run: |
-          mkdir -p ~/twrp/device/tecno/TECNO-KE5
-          rsync -a --exclude='.git' --exclude='.github' "${{ github.workspace }}/device_tree/" ~/twrp/device/tecno/TECNO-KE5/
+          mkdir -p ~/twrp/device/tecno/ke5
+          rsync -a --exclude='.git' --exclude='.github' "${{ github.workspace }}/device_tree/" ~/twrp/device/tecno/ke5/
 
       - name: Build TWRP recoveryimage
         run: |
@@ -71,15 +71,15 @@ jobs:
           source build/envsetup.sh
           export ALLOW_MISSING_DEPENDENCIES=true
           export LC_ALL=C
-          lunch twrp_TECNO-KE5-eng
+          lunch twrp_ke5-eng
           mka recoveryimage -j"$(nproc --all)"
-          ls -lh out/target/product/TECNO-KE5/recovery.img
-          sha256sum out/target/product/TECNO-KE5/recovery.img
+          ls -lh out/target/product/ke5/recovery.img
+          sha256sum out/target/product/ke5/recovery.img
           df -h
 
       - name: Upload built TWRP recovery.img
         uses: actions/upload-artifact@v4
         with:
           name: TWRP-twrp11-TECNO-KE5-GL
-          path: ~/twrp/out/target/product/TECNO-KE5/recovery.img
+          path: ~/twrp/out/target/product/ke5/recovery.img
           if-no-files-found: error

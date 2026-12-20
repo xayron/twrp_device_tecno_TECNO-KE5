@@ -6,9 +6,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/twrp_TECNO-KE5.mk
+    $(LOCAL_DIR)/twrp_ke5.mk
 
 COMMON_LUNCH_CHOICES := \
-    twrp_TECNO-KE5-user \
-    twrp_TECNO-KE5-userdebug \
-    twrp_TECNO-KE5-eng
+    twrp_ke5-user \
+    twrp_ke5-userdebug \
+    twrp_ke5-eng

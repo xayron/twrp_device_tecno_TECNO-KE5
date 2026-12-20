@@ -5,7 +5,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/tecno/TECNO-KE5
+DEVICE_PATH := device/tecno/ke5
 
 # For building with minimal manifest
 ALLOW_MISSING_DEPENDENCIES := true
@@ -103,3 +103,4 @@ TW_INCLUDE_NTFS_3G := true
 TW_BRIGHTNESS_PATH := "/sys/class/leds/lcd-backlight/brightness"
 TW_MAX_BRIGHTNESS := 255
 TW_DEFAULT_BRIGHTNESS := 128
+TARGET_OTA_ASSERT_DEVICE := TECNO-KE5,KE5-GL,ke5
