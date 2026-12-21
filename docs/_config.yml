@@ -1,0 +1,3 @@
+theme: jekyll-theme-cayman
+title: TECNO KE5 (KE5-GL) — TWRP 11 & LineageOS 20 GSI Guide
+description: Complete reproducible guide for partition backup, TWRP 11 bring-up, LineageOS 20 GSI flashing, Wi-Fi WPA3-SAE RRO fix, minimal GApps, and Magisk root.

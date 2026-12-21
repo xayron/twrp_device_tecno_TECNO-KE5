@@ -1,0 +1,4 @@
+*.bin binary
+*.fw binary
+*.img binary
+prebuilt/kernel binary

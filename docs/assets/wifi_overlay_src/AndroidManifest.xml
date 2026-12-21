@@ -1,0 +1,12 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.tecno.ke5.wifi.overlay"
+    android:versionCode="1"
+    android:versionName="1.0">
+    <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="33" />
+    <application android:hasCode="false" android:extractNativeLibs="false" />
+    <overlay
+        android:priority="999"
+        android:targetPackage="com.android.wifi.resources"
+        android:targetName="WifiCustomization"
+        android:isStatic="true" />
+</manifest>
