@@ -5,6 +5,8 @@ title: TECNO KE5 (KE5-GL) — TWRP 11 & LineageOS 20 GSI Guide
 
 # TECNO KE5 (KE5-GL) — Complete Backup, Treble GSI Preparation & Reproduction Guide
 
+> **AI Disclaimer:** Everything documented in this repository and guide—including partition backups, TWRP 11 device tree configuration and kernel/USB bring-up fixes, LineageOS 20 GSI flashing, the Wi-Fi WPA3-SAE RRO overlay, minimal GApps packaging, Magisk root steps, and this documentation—was planned, executed, debugged, and written by an AI assistant. Review commands and verify device-specific details before running them on your own hardware.
+
 **Date:** 2026-12-20  
 **Device Serial:** `<DEVICE_SERIAL>`  
 **Workspace:** `$WORK_DIR`
